@@ -1,0 +1,37 @@
+=== puma startup: 2026-01-22 20:33:32 +0000 ===
+=== puma startup: 2026-01-22 20:42:24 +0000 ===
+=== puma startup: 2026-01-22 20:49:46 +0000 ===
+=== puma startup: 2026-01-22 21:08:37 +0000 ===
+2026-01-22 21:10:24 +0000 HTTP parse error, malformed request ("GET /index.php" - (127.0.0.1)): #<Puma::HttpParserError: Invalid HTTP format, parsing fails. Bad protocol HTTP/1.0>
+=== puma startup: 2026-01-22 21:12:15 +0000 ===
+=== puma startup: 2026-01-22 21:12:20 +0000 ===
+=== puma startup: 2026-01-22 21:18:48 +0000 ===
+=== puma startup: 2026-01-22 21:22:08 +0000 ===
+=== puma startup: 2026-01-22 21:27:40 +0000 ===
+=== puma startup: 2026-01-22 21:32:09 +0000 ===
+=== puma startup: 2026-01-22 21:35:03 +0000 ===
+=== puma startup: 2026-01-22 21:48:54 +0000 ===
+=== puma startup: 2026-01-22 21:59:32 +0000 ===
+=== puma startup: 2026-01-22 22:01:29 +0000 ===
+=== puma startup: 2026-01-22 22:03:01 +0000 ===
+=== puma startup: 2026-01-22 22:06:20 +0000 ===
+=== puma startup: 2026-01-22 22:11:02 +0000 ===
+=== puma startup: 2026-01-22 22:12:00 +0000 ===
+=== puma startup: 2026-01-22 22:13:40 +0000 ===
+=== puma startup: 2026-01-22 22:13:43 +0000 ===
+=== puma startup: 2026-01-22 22:17:51 +0000 ===
+=== puma startup: 2026-01-22 22:25:02 +0000 ===
+=== puma startup: 2026-01-22 22:25:52 +0000 ===
+=== puma startup: 2026-01-22 22:28:14 +0000 ===
+=== puma startup: 2026-01-22 22:34:48 +0000 ===
+=== puma startup: 2026-01-23 14:02:06 +0000 ===
+=== puma startup: 2026-01-23 14:02:24 +0000 ===
+=== puma startup: 2026-01-23 14:02:49 +0000 ===
+=== puma startup: 2026-01-23 15:01:34 +0000 ===
+=== puma startup: 2026-01-23 15:11:59 +0000 ===
+=== puma startup: 2026-01-23 15:12:12 +0000 ===
+=== puma startup: 2026-01-23 15:21:07 +0000 ===
+=== puma startup: 2026-01-23 15:21:31 +0000 ===
+Bad request content body
+=== puma startup: 2026-01-23 18:41:09 +0000 ===
+=== puma startup: 2026-01-23 19:58:38 +0000 ===
